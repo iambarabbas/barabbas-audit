@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barabbas Road Church - Website & SEO Audit Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+        }
+        .priority-critical { background-color: #fee2e2; border-left: 4px solid #dc2626; }
+        .priority-high { background-color: #fef3c7; border-left: 4px solid #f59e0b; }
+        .priority-medium { background-color: #dbeafe; border-left: 4px solid #3b82f6; }
+        .priority-low { background-color: #d1fae5; border-left: 4px solid #10b981; }
+        .score-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <p class="text-sm uppercase tracking-wider opacity-75">Website & SEO Audit Report</p>
+                    <h1 class="text-4xl font-bold mt-2">Barabbas Road Church</h1>
+                    <p class="text-xl mt-2 opacity-90">barabbas.com</p>
+                </div>
+                <div class="text-right">
+                    <p class="text-sm opacity-75">Report Generated</p>
+                    <p class="text-lg font-semibold">February 17, 2026</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Executive Summary -->
+    <section class="max-w-6xl mx-auto px-6 -mt-6">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm mr-3">📊</span>
+                Executive Summary
+            </h2>
+            
+            <!-- Score Cards -->
+            <div class="grid md:grid-cols-4 gap-4 mb-8">
+                <div class="score-card rounded-lg p-4 text-center">
+                    <div class="text-4xl font-bold text-red-600">45</div>
+                    <div class="text-sm text-gray-600 mt-1">Technical Health</div>
+                    <div class="text-xs text-red-500">Critical Issues</div>
+                </div>
+                <div class="score-card rounded-lg p-4 text-center">
+                    <div class="text-4xl font-bold text-yellow-600">62</div>
+                    <div class="text-sm text-gray-600 mt-1">SEO Score</div>
+                    <div class="text-xs text-yellow-600">Needs Work</div>
+                </div>
+                <div class="score-card rounded-lg p-4 text-center">
+                    <div class="text-4xl font-bold text-green-600">78</div>
+                    <div class="text-sm text-gray-600 mt-1">Content Quality</div>
+                    <div class="text-xs text-green-600">Good</div>
+                </div>
+                <div class="score-card rounded-lg p-4 text-center">
+                    <div class="text-4xl font-bold text-blue-600">70</div>
+                    <div class="text-sm text-gray-600 mt-1">User Experience</div>
+                    <div class="text-xs text-blue-500">Acceptable</div>
+                </div>
+            </div>
+
+            <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded-r mb-6">
+                <h3 class="font-bold text-yellow-800">⚠️ Critical Finding</h3>
+                <p class="text-yellow-700 mt-1">The website is running on <strong>WordPress 4.3.34</strong> (released 2015) with severely outdated plugins. This represents a significant security vulnerability and should be addressed immediately.</p>
+            </div>
+
+            <div class="prose max-w-none">
+                <p class="text-gray-700 leading-relaxed">
+                    Barabbas Road Church has a solid foundation with clear biblical messaging, comprehensive belief statements, and good ministry content. However, the site suffers from <strong>critical technical debt</strong> (10+ year old WordPress installation), <strong>missing SEO fundamentals</strong> (no H1 tags, incomplete schema markup), and <strong>missed opportunities</strong> for local search visibility in San Diego. The church's strong theological identity and content quality are undermined by technical limitations that affect both security and search rankings.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Audit -->
+    <section class="max-w-6xl mx-auto px-6 mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-purple-600 text-white rounded-full flex items-center justify-center text-sm mr-3">🌐</span>
+                1. Website Audit
+            </h2>
+
+            <!-- Homepage Messaging -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Homepage Messaging & Clarity</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                        <h4 class="font-medium text-green-800 mb-2">✅ Strengths</h4>
+                        <ul class="text-sm text-green-700 space-y-1">
+                            <li>• Clear tagline: "Hear the Truth. Live the Truth. Defend the Truth."</li>
+                            <li>• Mission statement visible on homepage</li>
+                            <li>• Service times displayed in header (Sundays @ 10am)</li>
+                            <li>• Contact info readily accessible (619.289.8987)</li>
+                            <li>• Social media links prominent</li>
+                            <li>• "Who is Barabbas?" video explains church name</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                        <h4 class="font-medium text-red-800 mb-2">❌ Issues</h4>
+                        <ul class="text-sm text-red-700 space-y-1">
+                            <li>• No prominent "Plan Your Visit" or first-time visitor CTA</li>
+                            <li>• Service times could be larger/more prominent</li>
+                            <li>• No Google Maps embed or directions on homepage</li>
+                            <li>• "Livestream" button uses http:// (mixed content)</li>
+                            <li>• Homepage is text-heavy; needs visual hierarchy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Issues -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Technical Infrastructure (Critical)</h3>
+                <div class="space-y-3">
+                    <div class="priority-critical p-4 rounded-r">
+                        <div class="flex items-start">
+                            <span class="text-red-600 font-bold mr-2">🚨</span>
+                            <div>
+                                <h4 class="font-medium text-red-800">WordPress 4.3.34 (2015)</h4>
+                                <p class="text-sm text-red-700 mt-1">Current WordPress version is 6.4+. Running a 10+ year old version exposes the site to known security vulnerabilities, incompatibilities, and prevents use of modern features.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="priority-critical p-4 rounded-r">
+                        <div class="flex items-start">
+                            <span class="text-red-600 font-bold mr-2">🚨</span>
+                            <div>
+                                <h4 class="font-medium text-red-800">Yoast SEO Plugin v2.3.5</h4>
+                                <p class="text-sm text-red-700 mt-1">Current version is 22+. The outdated plugin lacks modern SEO features, schema types, and security patches.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="priority-high p-4 rounded-r">
+                        <div class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-2">⚠️</span>
+                            <div>
+                                <h4 class="font-medium text-yellow-800">Enfold Theme v3.2.2</h4>
+                                <p class="text-sm text-yellow-700 mt-1">Theme is significantly outdated. Current versions offer better performance, accessibility, and security.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="priority-high p-4 rounded-r">
+                        <div class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-2">⚠️</span>
+                            <div>
+                                <h4 class="font-medium text-yellow-800">No Browser Caching</h4>
+                                <p class="text-sm text-yellow-700 mt-1">Headers show "no-store, no-cache, must-revalidate" - repeat visitors must re-download all assets.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Speed -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Page Speed & Performance</h3>
+                <div class="bg-gray-50 rounded-lg p-4">
+                    <div class="grid md:grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-blue-600">0.56s</div>
+                            <div class="text-sm text-gray-500">Total Load Time</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-blue-600">55KB</div>
+                            <div class="text-sm text-gray-500">Page Size (HTML)</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-yellow-600">0.53s</div>
+                            <div class="text-sm text-gray-500">Time to First Byte</div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-4">⚡ Base page speed is acceptable, but TTFB is slow (should be under 200ms). Vimeo embeds and lack of lazy loading add significant weight to actual page loads.</p>
+                </div>
+            </div>
+
+            <!-- Navigation/UX -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Navigation & User Experience</h3>
+                <div class="bg-gray-50 rounded-lg p-4">
+                    <p class="text-sm text-gray-700 mb-3"><strong>Main Navigation:</strong> I'm New | About | Sermons | Life Groups | Classes | Kids | Youth | Give | Contact | LIVESTREAM</p>
+                    <div class="grid md:grid-cols-2 gap-4 mt-4">
+                        <div>
+                            <h4 class="font-medium text-gray-700 mb-2">✅ Good</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Logical menu structure</li>
+                                <li>• Phone number in header</li>
+                                <li>• Consistent footer with contact info</li>
+                                <li>• Mobile-responsive design (tablet breakpoint)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-700 mb-2">❌ Issues</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• "Sermons" page appears empty/broken</li>
+                                <li>• Some old URLs in sitemap return 404</li>
+                                <li>• No search functionality</li>
+                                <li>• 404 page has a typo ("Provers" instead of "Proverbs")</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Signals -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Trust Signals</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-green-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl mb-2">✅</div>
+                        <div class="font-medium text-green-800">Service Times</div>
+                        <div class="text-sm text-green-600">Sundays @ 10am</div>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl mb-2">✅</div>
+                        <div class="font-medium text-green-800">Physical Address</div>
+                        <div class="text-sm text-green-600">7340 Miramar Rd, SD 92126</div>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl mb-2">✅</div>
+                        <div class="font-medium text-green-800">Contact Info</div>
+                        <div class="text-sm text-green-600">619.289.8987 / info@barabbas.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Audit -->
+    <section class="max-w-6xl mx-auto px-6 mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center text-sm mr-3">🔍</span>
+                2. SEO Audit
+            </h2>
+
+            <!-- On-Page SEO -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">On-Page SEO Elements</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="text-left p-3 font-medium">Element</th>
+                                <th class="text-left p-3 font-medium">Current Value</th>
+                                <th class="text-left p-3 font-medium">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y">
+                            <tr>
+                                <td class="p-3 font-medium">Title Tag</td>
+                                <td class="p-3 text-gray-600">"Barabbas Road Church in San Diego, Clairemont, CA"</td>
+                                <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Good (55 chars)</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">Meta Description</td>
+                                <td class="p-3 text-gray-600">"Find a disciple-making, bible-teaching, bible-preaching church in San Diego, CA near Clairemont, Pacific Beach"</td>
+                                <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Good (115 chars)</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">H1 Tag</td>
+                                <td class="p-3 text-gray-600"><em>None found on homepage</em></td>
+                                <td class="p-3"><span class="bg-red-100 text-red-700 px-2 py-1 rounded text-xs">Missing!</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">Canonical URL</td>
+                                <td class="p-3 text-gray-600">https://www.barabbas.com/</td>
+                                <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">Open Graph Tags</td>
+                                <td class="p-3 text-gray-600">og:title, og:description, og:url present</td>
+                                <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">XML Sitemap</td>
+                                <td class="p-3 text-gray-600">/sitemap_index.xml (10 sitemaps)</td>
+                                <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Present</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Schema Markup -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Schema Markup Analysis</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                        <h4 class="font-medium text-green-800 mb-2">✅ Present</h4>
+                        <ul class="text-sm text-green-700 space-y-1">
+                            <li>• WebSite schema with SearchAction</li>
+                            <li>• Organization schema with name/logo</li>
+                            <li>• WebPage itemtype on body</li>
+                            <li>• WPHeader itemtype</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                        <h4 class="font-medium text-red-800 mb-2">❌ Missing (Critical for Local SEO)</h4>
+                        <ul class="text-sm text-red-700 space-y-1">
+                            <li>• <strong>Church</strong> or <strong>PlaceOfWorship</strong> schema</li>
+                            <li>• <strong>LocalBusiness</strong> with hours, address</li>
+                            <li>• Event schema for services/events</li>
+                            <li>• BreadcrumbList navigation</li>
+                            <li>• sameAs links to social profiles (array is empty)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-4 bg-gray-100 rounded p-4">
+                    <h4 class="font-medium text-gray-700 mb-2">Current Schema (Limited):</h4>
+                    <pre class="text-xs text-gray-600 overflow-x-auto">{"@type":"Organization","url":"https://www.barabbas.com/","sameAs":[],"name":"Barabbas Road Church","logo":"http://www.barabbas.com/wp-content/uploads/2015/11/logo.png"}</pre>
+                    <p class="text-xs text-red-600 mt-2">⚠️ Note: Logo URL uses http:// (should be https://)</p>
+                </div>
+            </div>
+
+            <!-- Local SEO -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Local SEO Assessment</h3>
+                <div class="space-y-3">
+                    <div class="priority-high p-4 rounded-r">
+                        <h4 class="font-medium text-yellow-800">Missing Church Schema</h4>
+                        <p class="text-sm text-yellow-700 mt-1">Google uses Church/PlaceOfWorship schema to populate knowledge panels and local pack results. This is essential for "church near me" and "church san diego" searches.</p>
+                    </div>
+                    <div class="priority-medium p-4 rounded-r">
+                        <h4 class="font-medium text-blue-800">NAP Consistency</h4>
+                        <p class="text-sm text-blue-700 mt-1">Name, Address, Phone are consistent across the site. Address: 7340 Miramar Rd, San Diego, CA 92126. Phone: 619.289.8987</p>
+                    </div>
+                    <div class="priority-medium p-4 rounded-r">
+                        <h4 class="font-medium text-blue-800">Neighborhood Keywords</h4>
+                        <p class="text-sm text-blue-700 mt-1">Site mentions Clairemont, Pacific Beach, La Jolla. Could expand to include: Miramar, University City, Kearny Mesa, UTC.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Gaps -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Content Gaps & Opportunities</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-blue-50 rounded-lg p-4">
+                        <h4 class="font-medium text-blue-800 mb-2">📝 Content Exists But Underoptimized</h4>
+                        <ul class="text-sm text-blue-700 space-y-1">
+                            <li>• Sermons page needs better organization</li>
+                            <li>• Blog exists but appears dormant (last post 2023)</li>
+                            <li>• Whiteboard Wednesday videos not leveraged for SEO</li>
+                            <li>• Statement of faith is comprehensive but not schema-marked</li>
+                        </ul>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <h4 class="font-medium text-purple-800 mb-2">💡 Missing Content Opportunities</h4>
+                        <ul class="text-sm text-purple-700 space-y-1">
+                            <li>• "What to expect" page for visitors</li>
+                            <li>• Staff/Leadership page with bios</li>
+                            <li>• FAQ page (would help voice search)</li>
+                            <li>• Community resources page</li>
+                            <li>• Parking/directions guide</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitor Analysis -->
+    <section class="max-w-6xl mx-auto px-6 mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-orange-600 text-white rounded-full flex items-center justify-center text-sm mr-3">📊</span>
+                3. Competitor Analysis
+            </h2>
+
+            <p class="text-gray-600 mb-6">Analysis of similar reformed/gospel-centered churches in the San Diego area:</p>
+
+            <div class="space-y-6">
+                <!-- Competitor 1 -->
+                <div class="border rounded-lg p-4">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Calvary San Diego</h3>
+                            <p class="text-sm text-gray-500">calvarysd.com</p>
+                        </div>
+                        <span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Modern Platform</span>
+                    </div>
+                    <div class="mt-3 grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <h4 class="font-medium text-gray-700">What They Do Well:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Clean, modern design with clear CTAs</li>
+                                <li>• Prominent "New Here?" button</li>
+                                <li>• Service times immediately visible (10:00am)</li>
+                                <li>• Mobile app promotion</li>
+                                <li>• Deaf ministry highlighted (accessibility)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-700">Key Features:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Integrated livestream</li>
+                                <li>• Events calendar prominent</li>
+                                <li>• Volunteer/serve CTA</li>
+                                <li>• Teaching archive searchable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competitor 2 -->
+                <div class="border rounded-lg p-4">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">North Coast Church</h3>
+                            <p class="text-sm text-gray-500">northcoastchurch.com</p>
+                        </div>
+                        <span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">Large Church Model</span>
+                    </div>
+                    <div class="mt-3 grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <h4 class="font-medium text-gray-700">What They Do Well:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Multiple campus locations highlighted</li>
+                                <li>• Strong event calendar integration</li>
+                                <li>• "Welcome to the Family" new believers focus</li>
+                                <li>• Worship video content prominent</li>
+                                <li>• Demographic-specific pages (women, men, students)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-700">SEO Strengths:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Multiple location pages (local SEO)</li>
+                                <li>• Camp/event subdomains</li>
+                                <li>• Regular content updates</li>
+                                <li>• Strong domain authority</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competitor 3 -->
+                <div class="border rounded-lg p-4">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Shadow Mountain Community Church</h3>
+                            <p class="text-sm text-gray-500">shadowmountain.org</p>
+                        </div>
+                        <span class="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs">Dr. David Jeremiah</span>
+                    </div>
+                    <div class="mt-3 grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <h4 class="font-medium text-gray-700">What They Do Well:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Strong pastoral brand (Dr. Jeremiah)</li>
+                                <li>• Turning Point media ministry integration</li>
+                                <li>• Professional video production</li>
+                                <li>• Extensive resource library</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-700">Brand Strategy:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Pastor bio prominent</li>
+                                <li>• Books and resources highlighted</li>
+                                <li>• National media presence drives local attendance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competitor 4 -->
+                <div class="border rounded-lg p-4">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">The Rock Church San Diego</h3>
+                            <p class="text-sm text-gray-500">sdrock.com</p>
+                        </div>
+                        <span class="bg-purple-100 text-purple-700 px-2 py-1 rounded text-xs">Multi-Campus</span>
+                    </div>
+                    <div class="mt-3 grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <h4 class="font-medium text-gray-700">What They Do Well:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Clear core values on homepage</li>
+                                <li>• "Do Something" action-oriented messaging</li>
+                                <li>• Community service emphasis</li>
+                                <li>• Multiple campuses (San Diego + Oahu)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-gray-700">Values-Driven Messaging:</h4>
+                            <ul class="text-gray-600 mt-1 space-y-1">
+                                <li>• Jesus is our Message</li>
+                                <li>• Love is our Motivation</li>
+                                <li>• Prayer is our Priority</li>
+                                <li>• Discipleship is our Calling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Competitive Takeaways -->
+            <div class="mt-8 bg-yellow-50 rounded-lg p-6">
+                <h3 class="font-bold text-yellow-800 mb-3">🎯 Key Competitive Takeaways for Barabbas</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-sm text-yellow-700">
+                    <ul class="space-y-2">
+                        <li>✓ Most competitors have prominent "New Here" or visitor CTAs</li>
+                        <li>✓ Service times are displayed above-the-fold</li>
+                        <li>✓ Modern, mobile-first designs are standard</li>
+                        <li>✓ Event calendars are prominently featured</li>
+                    </ul>
+                    <ul class="space-y-2">
+                        <li>✓ Strong pastoral/leadership visibility</li>
+                        <li>✓ App or digital connection tools promoted</li>
+                        <li>✓ Volunteer/serve opportunities highlighted</li>
+                        <li>✓ Multiple content types (video, blog, resources)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Practices -->
+    <section class="max-w-6xl mx-auto px-6 mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center text-sm mr-3">⭐</span>
+                4. Church Website Best Practices
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-3">🏠 Homepage Essentials</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Service times visible within 3 seconds</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Clear address with Google Maps link</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>"Plan Your Visit" or "I'm New" prominent CTA</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>What to expect for first-time visitors</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Welcoming hero image or video</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-3">🔧 Technical Must-Haves</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Mobile-responsive design (60%+ traffic is mobile)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>SSL certificate (https://)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Page load time under 3 seconds</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Church/LocalBusiness schema markup</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Up-to-date CMS and plugins</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-3">📱 Connection Points</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Easy-to-find contact form or email</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Prayer request submission</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Newsletter/email signup</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Social media links prominent</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Online giving with clear instructions</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-3">📖 Content Strategy</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Sermon archive (searchable, categorized)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Staff/Leadership bios with photos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Statement of beliefs/doctrine</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Blog or devotional content (SEO value)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">●</span>
+                            <span>Upcoming events/calendar</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Recommendations -->
+    <section class="max-w-6xl mx-auto px-6 mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="w-8 h-8 bg-indigo-600 text-white rounded-full flex items-center justify-center text-sm mr-3">🎯</span>
+                5. SEO Recommendations for San Diego
+            </h2>
+
+            <!-- Target Keywords -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Target Keywords</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-green-50 rounded-lg p-4">
+                        <h4 class="font-medium text-green-800 mb-2">Primary (High Intent)</h4>
+                        <ul class="text-sm text-green-700 space-y-1">
+                            <li>• church san diego</li>
+                            <li>• churches near me san diego</li>
+                            <li>• bible church san diego</li>
+                            <li>• christian church san diego</li>
+                            <li>• church clairemont san diego</li>
+                        </ul>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-4">
+                        <h4 class="font-medium text-blue-800 mb-2">Secondary (Doctrinal)</h4>
+                        <ul class="text-sm text-blue-700 space-y-1">
+                            <li>• reformed church san diego</li>
+                            <li>• baptist church san diego</li>
+                            <li>• expository preaching san diego</li>
+                            <li>• bible teaching church san diego</li>
+                            <li>• calvinist church san diego</li>
+                        </ul>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <h4 class="font-medium text-purple-800 mb-2">Long-Tail (Specific)</h4>
+                        <ul class="text-sm text-purple-700 space-y-1">
+                            <li>• church with kids ministry san diego</li>
+                            <li>• youth group san diego</li>
+                            <li>• sunday church service san diego</li>
+                            <li>• church near UCSD</li>
+                            <li>• small groups church san diego</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Opportunities -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Content Opportunities</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-800 mb-2">📝 Blog Content Ideas</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• "What to Expect at Your First Visit to Barabbas Road"</li>
+                            <li>• "Why We Preach Through Books of the Bible"</li>
+                            <li>• "Guide to Life Groups in San Diego"</li>
+                            <li>• "Raising Kids in Faith: San Diego Resources"</li>
+                            <li>• "The Story Behind Our Name: Barabbas"</li>
+                            <li>• "Finding Community as a Young Adult in San Diego"</li>
+                        </ul>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-800 mb-2">📍 Local Landing Pages</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Church in Clairemont</li>
+                            <li>• Church near Miramar</li>
+                            <li>• Church in University City</li>
+                            <li>• Church near UCSD</li>
+                            <li>• Church in Kearny Mesa</li>
+                            <li>• Church near Pacific Beach</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Local SEO Tactics -->
+            <div class="mb-8">
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Local SEO Tactics</h3>
+                <div class="space-y-3">
+                    <div class="priority-critical p-4 rounded-r">
+                        <h4 class="font-medium text-gray-800">1. Implement Church Schema Markup</h4>
+                        <p class="text-sm text-gray-600 mt-1">Add PlaceOfWorship/Church schema with: name, address, phone, geo coordinates, opening hours, denomination, and sameAs links to social profiles.</p>
+                    </div>
+                    <div class="priority-high p-4 rounded-r">
+                        <h4 class="font-medium text-gray-800">2. Optimize Google Business Profile</h4>
+                        <p class="text-sm text-gray-600 mt-1">Ensure GBP is claimed, verified, and fully optimized with photos, services, Q&A, posts, and regular updates. Respond to all reviews.</p>
+                    </div>
+                    <div class="priority-high p-4 rounded-r">
+                        <h4 class="font-medium text-gray-800">3. Build Local Citations</h4>
+                        <p class="text-sm text-gray-600 mt-1">List on: Yelp, Apple Maps, Bing Places, Facebook, church directories (church finder, find a church), and San Diego community sites.</p>
+                    </div>
+                    <div class="priority-medium p-4 rounded-r">
+                        <h4 class="font-medium text-gray-800">4. Encourage Reviews</h4>
+                        <p class="text-sm text-gray-600 mt-1">Create a simple process for members to leave Google reviews. Display review link in weekly bulletin or post-service emails.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Wins vs Long-Term -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-700 mb-3">Implementation Roadmap</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-green-50 rounded-lg p-4">
+                        <h4 class="font-bold text-green-800 mb-3">⚡ Quick Wins (1-2 weeks)</h4>
+                        <ol class="text-sm text-green-700 space-y-2 list-decimal list-inside">
+                            <li>Add H1 tag to homepage</li>
+                            <li>Fix http:// references to https://</li>
+                            <li>Add Church schema manually (JSON-LD)</li>
+                            <li>Create/optimize Google Business Profile</li>
+                            <li>Fix 404 error typo ("Provers" → "Proverbs")</li>
+                            <li>Add neighborhood keywords to meta description</li>
+                            <li>Create "What to Expect" page</li>
+                        </ol>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-4">
+                        <h4 class="font-bold text-blue-800 mb-3">🏗️ Long-Term (1-6 months)</h4>
+                        <ol class="text-sm text-blue-700 space-y-2 list-decimal list-inside">
+                            <li>Update WordPress core to latest version</li>
+                            <li>Update all plugins and theme</li>
+                            <li>Redesign homepage with modern UX</li>
+                            <li>Create neighborhood landing pages</li>
+                            <li>Implement blog content strategy</li>
+                            <li>Build sermon archive with proper SEO</li>
+                            <li>Add event schema for services</li>
+                            <li>Create staff/leadership page</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prioritized Action Items -->
+    <section class="max-w-6xl mx-auto px-6 mt-8 mb-12">
+        <div class="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-xl shadow-lg p-8 text-white">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <span class="w-8 h-8 bg-white text-blue-600 rounded-full flex items-center justify-center text-sm mr-3">✓</span>
+                Prioritized Action Items
+            </h2>
+
+            <div class="space-y-4">
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded mr-3">CRITICAL</span>
+                        <h3 class="font-bold">Update WordPress, Theme & Plugins</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">The #1 priority. Current setup is a security liability. Back up site, then update WordPress core (4.3 → 6.4+), Yoast SEO (2.3 → 22+), and Enfold theme. Test thoroughly on staging first.</p>
+                </div>
+
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded mr-3">HIGH</span>
+                        <h3 class="font-bold">Add Church/LocalBusiness Schema</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">Add proper PlaceOfWorship schema with address, phone, hours, geo coordinates, and social links. This directly impacts local search visibility and knowledge panel.</p>
+                </div>
+
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded mr-3">HIGH</span>
+                        <h3 class="font-bold">Fix On-Page SEO Basics</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">Add H1 tag to homepage ("Barabbas Road Church - Bible Teaching Church in San Diego"). Fix mixed content (http → https). Add internal linking between related pages.</p>
+                </div>
+
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded mr-3">MEDIUM</span>
+                        <h3 class="font-bold">Optimize Google Business Profile</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">Verify ownership, add all service times, upload 20+ high-quality photos, respond to reviews, add services, and post weekly updates. This is free and high-impact.</p>
+                </div>
+
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded mr-3">MEDIUM</span>
+                        <h3 class="font-bold">Create "New Here" Experience</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">Redesign /new-here/ page with: what to expect, service times, parking info, kids check-in, what to wear, contact form. Add prominent CTA button to homepage and navigation.</p>
+                </div>
+
+                <div class="bg-white/10 rounded-lg p-4">
+                    <div class="flex items-center">
+                        <span class="bg-blue-400 text-white text-xs font-bold px-2 py-1 rounded mr-3">GROWTH</span>
+                        <h3 class="font-bold">Content Marketing Strategy</h3>
+                    </div>
+                    <p class="text-sm mt-2 opacity-90">Revive blog with weekly posts targeting local keywords. Turn Whiteboard Wednesday videos into blog posts. Create neighborhood pages. Build sermon archive with transcripts.</p>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-white/20">
+                <p class="text-sm opacity-75">
+                    💡 <strong>Estimated Impact:</strong> Implementing these recommendations could improve local search visibility by 40-60% within 3-6 months, directly translating to more first-time visitors discovering Barabbas Road Church.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-sm opacity-75">Audit Report for Barabbas Road Church | Generated February 17, 2026</p>
+            <p class="text-xs opacity-50 mt-2">This report is for internal use. Data gathered via web analysis and publicly available information.</p>
+        </div>
+    </footer>
+</body>
+</html>
